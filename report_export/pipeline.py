@@ -36,7 +36,7 @@ class RunSummary:
             if name in self.failed:
                 lines.append(f"❌ {name}: {self.failed[name]}")
             else:
-                lines.append(f"✅ {name}: +{self.added[name]} строк, дублей пропущено {self.skipped[name]}")
+                lines.append(f"✅ {name}: добавлено {self.added[name]}, дублей пропущено {self.skipped[name]}")
         return "\n".join(lines)
 
 
