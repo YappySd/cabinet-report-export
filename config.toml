@@ -1,0 +1,41 @@
+# Настройки под конкретный кабинет. Для демо всё уже заполнено.
+# Чтобы подключить другой кабинет, обычно хватает поменять base_url и селекторы.
+
+[cabinet]
+base_url = "http://127.0.0.1:8765"
+login_path = "/login"
+reports_path = "/reports"
+
+[selectors]
+# Элемент, который виден только после входа (имя аккаунта, аватар и т.п.)
+logged_in_marker = "[data-testid=account-name]"
+campaign_select  = "[data-testid=campaign-select]"
+date_from        = "[data-testid=date-from]"
+date_to          = "[data-testid=date-to]"
+generate_button  = "[data-testid=generate]"
+download_link    = "[data-testid=download-link]"
+
+[report]
+campaigns = [
+  "Зимняя распродажа",
+  "Бренд — поиск",
+  "Аксессуары для смартфонов",
+  "Ретаргетинг",
+]
+# Сколько последних полных дней выгружать (7 = прошлая неделя по вчера)
+period_days = 7
+# По каким колонкам считать строку дублем (вместе с названием кампании).
+# Пусто = сравнивать строку целиком.
+key_columns = ["date", "campaign_id"]
+timeout_seconds = 120
+retries = 2
+
+[output]
+# "csv" — без Google, "sheets" — в Google Таблицу (ключи в .env)
+mode = "csv"
+csv_path = "output/reports.csv"
+worksheet = "Отчёты"
+
+[schedule]
+weekday = "mon"
+time = "09:00"
