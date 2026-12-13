@@ -40,23 +40,9 @@ python -m report_export login
 python -m report_export run --headed
 ```
 
-Результат появится в `output/reports.csv`. Если запустить `run` ещё раз, новых строк не прибавится: все они уже есть.
+Результат появится в `output/reports.csv`. Скриншоты всех шагов на демо-кабинете снимаются командой `python tools/make_screenshots.py` (в папку `docs/screenshots/`). Если запустить `run` ещё раз, новых строк не прибавится: все они уже есть.
 
-## Скриншоты
-
-| Вход в кабинет | Заказ отчёта |
-|---|---|
-| ![](docs/screenshots/01-login.png) | ![](docs/screenshots/02-reports.png) |
-| **Отчёт формируется** | **Отчёт готов** |
-| ![](docs/screenshots/03-generating.png) | ![](docs/screenshots/04-ready.png) |
-
-Итоговая таблица:
-
-![](docs/screenshots/05-result.png)
-
-Скриншоты снимаются автоматически: `python tools/make_screenshots.py`.
-
-### Пример результата
+## Пример результата
 
 Две выгрузки с пересекающимися периодами (7–9 и 8–10 декабря): во второй раз добавился только новый день, дубли пропущены. Полный файл: [docs/sample_output.csv](docs/sample_output.csv).
 
