@@ -1,0 +1,10 @@
+.env
+credentials/
+.browser-profile/
+downloads/
+output/
+logs/
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
