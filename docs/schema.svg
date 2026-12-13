@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#5b6478"/>
+    </marker>
+    <style>
+      .box{fill:#ffffff;stroke:#cfd5e2;stroke-width:1.5}
+      .accent{fill:#14213d}
+      .t{font-size:14px;font-weight:600;fill:#14213d}
+      .w{font-size:14px;font-weight:600;fill:#ffffff}
+      .s{font-size:12px;fill:#5b6478}
+      .sw{font-size:12px;fill:#d9deea}
+      .l{stroke:#5b6478;stroke-width:1.6;fill:none;marker-end:url(#a)}
+    </style>
+  </defs>
+  <rect width="900" height="300" fill="#f4f6fa" rx="14"/>
+
+  <rect class="box" x="20" y="40" width="160" height="90" rx="10"/>
+  <text class="t" x="36" y="68">⏰ Расписание</text>
+  <text class="s" x="36" y="90">раз в неделю</text>
+  <text class="s" x="36" y="108">или вручную: run</text>
+
+  <rect class="accent" x="220" y="40" width="200" height="90" rx="10"/>
+  <text class="w" x="236" y="68">🌐 Playwright</text>
+  <text class="sw" x="236" y="90">сохранённый профиль,</text>
+  <text class="sw" x="236" y="108">пароль скрипт не знает</text>
+
+  <rect class="box" x="460" y="20" width="420" height="130" rx="10"/>
+  <text class="t" x="476" y="48">📊 Личный кабинет (по каждой кампании)</text>
+  <text class="s" x="476" y="74">1. выбрать кампанию и период</text>
+  <text class="s" x="476" y="94">2. «Сформировать отчёт»</text>
+  <text class="s" x="476" y="114">3. дождаться готовности (повторы, скриншот при ошибке)</text>
+  <text class="s" x="476" y="134">4. скачать ZIP</text>
+
+  <rect class="box" x="460" y="180" width="200" height="90" rx="10"/>
+  <text class="t" x="476" y="208">📦 Распаковка</text>
+  <text class="s" x="476" y="230">ZIP / GZ / CSV,</text>
+  <text class="s" x="476" y="248">UTF-8 и cp1251, ; или ,</text>
+
+  <rect class="box" x="240" y="180" width="180" height="90" rx="10"/>
+  <text class="t" x="256" y="208">🧹 Без дублей</text>
+  <text class="s" x="256" y="230">ключ: кампания +</text>
+  <text class="s" x="256" y="248">дата + ID строки</text>
+
+  <rect class="accent" x="20" y="180" width="180" height="90" rx="10"/>
+  <text class="w" x="36" y="208">📗 Google Таблица</text>
+  <text class="sw" x="36" y="230">или CSV-файл</text>
+  <text class="sw" x="36" y="248">+ итог в Telegram</text>
+
+  <path class="l" d="M180 85H216"/>
+  <path class="l" d="M420 85H456"/>
+  <path class="l" d="M560 150V176"/>
+  <path class="l" d="M460 225H424"/>
+  <path class="l" d="M240 225H204"/>
+</svg>
